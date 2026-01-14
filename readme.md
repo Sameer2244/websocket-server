@@ -1,0 +1,5 @@
+# env
+
+SECRET_KEY="MY_JWT_TOKEN"
+MONGODB_URL=mongodb://127.0.0.1:27017/chatapp
+PORT=3000
